@@ -1,0 +1,32 @@
+[
+  {
+    "story": "Once upon a time, a clever little robot named Pip lost his shiny blue gear. He looked under the sofa and behind the curtains, but it was nowhere to be found. Finally, he found it inside his own charging station!",
+    "question": "What colour was Pip's lost gear?",
+    "options": ["Red", "Green", "Blue", "Yellow"],
+    "answer": "Blue"
+  },
+  {
+    "story": "Barnaby the Bear loved honey more than anything. One sunny morning, he followed a busy bee to a big oak tree. There, he found a giant honeycomb dripping with sweet, golden honey. He shared it with all his forest friends.",
+    "question": "What did Barnaby the Bear follow to the tree?",
+    "options": ["A rabbit", "A busy bee", "A butterfly", "A squirrel"],
+    "answer": "A busy bee"
+  },
+  {
+    "story": "Sparky the Dragon couldn't breathe fire like the others. Instead, he breathed colorful bubbles! At first he was sad, but then he realized he could make the best parties in the kingdom. Everyone loved Sparky's bubble shows.",
+    "question": "What did Sparky the Dragon breathe instead of fire?",
+    "options": ["Smoke", "Water", "Ice", "Bubbles"],
+    "answer": "Bubbles"
+  },
+  {
+    "story": "Luna the Little Fox wanted to touch the moon. She climbed the highest hill in the valley. While she couldn't reach the moon, she saw how beautiful the stars looked from up there. She felt very happy and fell fast asleep.",
+    "question": "Where did Luna the Little Fox climb to?",
+    "options": ["A tree", "The highest hill", "A mountain", "A tower"],
+    "answer": "The highest hill"
+  },
+  {
+    "story": "Milo the Monkey found a mysterious map in a banana leaf. It led him through the jungle to a hidden waterfall. Behind the water, he found a chest full of silver bells that made the most beautiful music.",
+    "question": "What was inside the hidden chest?",
+    "options": ["Gold coins", "Bananas", "Silver bells", "Jewels"],
+    "answer": "Silver bells"
+  }
+]
